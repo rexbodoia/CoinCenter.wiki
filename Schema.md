@@ -38,3 +38,14 @@
 | amount           | integer       | not null                      |
 | udpdated_at      | datetime      | not null                      |
 | created_at       | datetime      | not null                      |
+
+
+## Cards
+
+| Column Name      | Data Type     | Details                       |
+| ---------------- |:-------------:| -----------------------------:|
+| id               | integer       | not null, primary key, unique |
+| owner_id         | integer       | not null, indexed, foreign_key|
+| card_num_digest  | string        | not null                      |
+| udpdated_at      | datetime      | not null                      |
+| created_at       | datetime      | not null                      |
