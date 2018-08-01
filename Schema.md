@@ -6,6 +6,7 @@
 | username         | string        | not null, indexed, unique    |
 | first_name       | string        | not null                     |
 | last_name        | string        | not null                     |
+| birthday         | string        | not null                     |
 | email            | string        | not null, indexed, unique    |
 | img_url          | string        | not null                     |
 | password_digest  | string        | not null                     |
