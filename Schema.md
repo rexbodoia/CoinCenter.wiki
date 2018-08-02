@@ -23,7 +23,7 @@
 | ---------------- |:-------------:| ----------------------------:|
 | id               | integer       | not null, primary key, unique|
 | name             | string        | not null                     |
-| abbrev           | string        | not null, unique             |
+| ticker_symbol    | string        | not null, unique             |
 | udpdated_at      | datetime      | not null                     |
 | created_at       | datetime      | not null                     |
 
