@@ -24,7 +24,6 @@
 | id               | integer       | not null, primary key, unique|
 | name             | string        | not null                     |
 | abbrev           | string        | not null, unique             |
-| price            | float         | not null                     |
 | udpdated_at      | datetime      | not null                     |
 | created_at       | datetime      | not null                     |
 
