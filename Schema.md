@@ -50,3 +50,25 @@
 | card_num_digest  | string        | not null                      |
 | udpdated_at      | datetime      | not null                      |
 | created_at       | datetime      | not null                      |
+
+
+## Dates
+
+| Column Name      | Data Type     | Details                       |
+| ---------------- |:-------------:| -----------------------------:|
+| id               | integer       | not null, primary key, unique |
+| date             | datetime      | not null                      |
+| udpdated_at      | datetime      | not null                      |
+| created_at       | datetime      | not null                      |
+
+
+## Coin Prices
+
+| Column Name      | Data Type     | Details                       |
+| ---------------- |:-------------:| -----------------------------:|
+| id               | integer       | not null, primary key, unique |
+| date_id          | integer       | not null, indexed, foreign_key|
+| coin_id          | integer       | not null, indexed, foreign_key|
+| price            | float         | not null                      |
+| udpdated_at      | datetime      | not null                      |
+| created_at       | datetime      | not null                      |
