@@ -51,22 +51,12 @@
 | created_at       | datetime      | not null                      |
 
 
-## Dates
+## Prices
 
 | Column Name      | Data Type     | Details                       |
 | ---------------- |:-------------:| -----------------------------:|
 | id               | integer       | not null, primary key, unique |
 | date             | datetime      | not null                      |
-| updated_at       | datetime      | not null                      |
-| created_at       | datetime      | not null                      |
-
-
-## Coin Prices
-
-| Column Name      | Data Type     | Details                       |
-| ---------------- |:-------------:| -----------------------------:|
-| id               | integer       | not null, primary key, unique |
-| date_id          | integer       | not null, indexed, foreign_key|
 | coin_id          | integer       | not null, indexed, foreign_key|
 | price            | float         | not null                      |
 | updated_at       | datetime      | not null                      |
