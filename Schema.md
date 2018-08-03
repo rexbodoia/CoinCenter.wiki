@@ -28,7 +28,7 @@
 | created_at       | datetime      | not null                     |
 
 
-## Ownerships
+## Balances
 
 | Column Name      | Data Type     | Details                       |
 | ---------------- |:-------------:| -----------------------------:|
