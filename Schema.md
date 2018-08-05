@@ -21,9 +21,9 @@
 | Column Name      | Data Type     | Details                      |
 | ---------------- |:-------------:| ----------------------------:|
 | id               | integer       | not null, primary key, unique|
-| name             | string        | not null                     |
+| name             | string        | not null, unique             |
 | ticker_symbol    | string        | not null, unique             |
-| price            | integer       | not null                     |
+| price            | float         | not null                     |
 | updated_at       | datetime      | not null                     |
 | created_at       | datetime      | not null                     |
 
@@ -35,7 +35,7 @@
 | id               | integer       | not null, primary key, unique |
 | user_id          | integer       | not null, indexed, foreign_key|
 | coin_id          | integer       | not null, indexed, foreign_key|
-| amount           | integer       | not null                      |
+| amount           | float         | not null                      |
 | updated_at       | datetime      | not null                      |
 | created_at       | datetime      | not null                      |
 
