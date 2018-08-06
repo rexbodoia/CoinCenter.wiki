@@ -19,7 +19,7 @@
 + `POST` `/api/users/user_id/balances` - add a new balance for a user
 + `PATCH` `/api/users/user_id/balances/balance_id` - change the amount of a balance
 + `DELETE` `/api/users/user_id/balances/balance_id` - remove a balance
-###Transactions
+### Transactions
 + `GET` `/api/transactions/` - retrieve all of the transactions
 + `GET` `/api/users/user_id/transactions` - retrieve all of a user's transactions
 + `POST` `/api/users/user_id/transactions` - add a new transaction for a given user
