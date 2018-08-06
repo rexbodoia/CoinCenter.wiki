@@ -23,7 +23,7 @@
 | id               | integer       | not null, primary key, unique|
 | name             | string        | not null, unique             |
 | ticker_symbol    | string        | not null, unique             |
-| price            | float         | not null                     |
+| current_price    | float         | not null                     |
 | updated_at       | datetime      | not null                     |
 | created_at       | datetime      | not null                     |
 
@@ -59,5 +59,17 @@
 | date             | datetime      | not null                      |
 | coin_id          | integer       | not null, indexed, foreign_key|
 | price            | float         | not null                      |
+| updated_at       | datetime      | not null                      |
+| created_at       | datetime      | not null                      |
+
+## Transactions
+
+| Column Name      | Data Type     | Details                       |
+| ---------------- |:-------------:| -----------------------------:|
+| id               | integer       | not null, primary key, unique |
+| date             | datetime      | not null                      |
+| user_id          | integer       | not null, indexed, foreign_key|
+| coin_id          | integer       | not null, indexed, foreign_key|
+| amount           | float         | not null                      |
 | updated_at       | datetime      | not null                      |
 | created_at       | datetime      | not null                      |
