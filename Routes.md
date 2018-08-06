@@ -14,12 +14,16 @@
 ### Cards
 + `GET` `/api/users/user_id/cards` - retrieve all of a user’s cards
 + `POST` `/api/users/user_id/cards` - add a new card for a user
-Balances
+### Balances
 + `GET` `/api/users/user_id/balances` - retrieve all balances for a given user
 + `POST` `/api/users/user_id/balances` - add a new balance for a user
 + `PATCH` `/api/users/user_id/balances/balance_id` - change the amount of a balance
 + `DELETE` `/api/users/user_id/balances/balance_id` - remove a balance
-
+###Transactions
++ `GET` `/api/transactions/` - retrieve all of the transactions
++ `GET` `/api/users/user_id/transactions` - retrieve all of a user's transactions
++ `POST` `/api/users/user_id/transactions` - add a new transaction for a given user
++ `DELETE` `/api/users/user_id/transactions` - remove a user's transaction (if something went wrong)
 
 ## Frontend Routes:
 + `/signin`
