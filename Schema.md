@@ -1,6 +1,6 @@
 # `Users`
 
-| Column Name    | Data Type     | Details                      |
+| Column Name      | Data Type     | Details                      |
 | ---------------- |:-------------:| ----------------------------:|
 | `id`             | integer       | not null, primary key, unique|
 | `username`       | string        | not null, indexed, unique    |
@@ -11,14 +11,14 @@
 | `password_digest`| string        | not null                     |
 | `session_token`  | string        | not null, indexed, unique    |
 | `phone_number`   | string        | not null, indexed, unique    |
-| `card_digest`    | string        | not null, indexed, unique    |
+| `card_digest`    | string        | indexed                      |
 | `updated_at`     | datetime      | not null                     |
 | `created_at`     | datetime      | not null                     |
 
 
 # `Coins`
 
-| Column Name    | Data Type     | Details                      |
+| Column Name      | Data Type     | Details                      |
 | ---------------- |:-------------:| ----------------------------:|
 | `id`             | integer       | not null, primary key, unique|
 | `name`           | string        | not null, unique             |
