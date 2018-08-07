@@ -3,14 +3,14 @@ CoinCenter is a CoinBase clone, which allows users to view price history charts 
 ### 1. New account creation, login, and demo login
 ### 2. Production README
 ### 3. Hosting on Heroku
-### 4. Coin price history charts:
+### 4. Coin price history charts: (3.5 days)
 + Users can view an interactive price history chart for each of the four coins
-### 5. Full dashboard tab:
+### 5. Full dashboard tab: (2.5 days)
 + Portfolio-value chart, coin distribution, and recent transactions will be displayed
-+ Balances for each coin will be created, read, updated, and even deleted based upon how a user invests
-### 6. Buy/sell tab:
++ Balances for each coin will be created, updated, and even destroyed based upon how a user invests
+### 6. Buy/sell tab: (2 days)
 + There is a buy sub-tab and a sell sub-tab, each of which lets a user choose one of the four coins and then enter an amount to either buy or sell
-### 7. Transaction details within buy/sell
+### 7. Transaction details within buy/sell (2 days)
 
 ## Bonus:
 ### 8. Extensive login security including phone number
