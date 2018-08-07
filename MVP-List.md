@@ -17,3 +17,5 @@ CoinCenter is a CoinBase clone, which allows users to view price history charts 
   + Users have a wallet for USD and each coin, and can send/receive coins to other crypto addresses
 + Settings tab:
   + Users can change their personal information, preferences, linked accounts, and view their account privileges
+
+This website is modeled after coin base's website, on which one can buy and sell four of the most prominent cryptocurrencies.
