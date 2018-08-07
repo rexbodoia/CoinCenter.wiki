@@ -11,7 +11,7 @@ CoinCenter is a CoinBase clone, which allows users to view price history charts 
   + There is a buy sub-tab and a sell sub-tab, each of which lets a user choose one of the four coins and then enter an amount
   + Displays details about the transaction on the side
 
-### Bonus:
+##### Bonus:
 + Extensive login security including phone number
 + Accounts tab:
   + Users have a wallet for USD and each coin, and can send/receive coins to other crypto addresses
