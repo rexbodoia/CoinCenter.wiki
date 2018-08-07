@@ -38,7 +38,9 @@
 | `amount`         | float         | not null                      |
 | `updated_at`     | datetime      | not null                      |
 | `created_at`     | datetime      | not null                      |
-
++ user_id points to a user, while coin_id points to a coin
++ this table is essentially a joins table
++ the corresponding associations are as follows: a balance belongs to a user and to a coin, and coins and users each have many balances
 
 # `Cards`
 
@@ -49,7 +51,8 @@
 | `card_num_digest`| string        | not null                      |
 | `updated_at`     | datetime      | not null                      |
 | `created_at`     | datetime      | not null                      |
-
++ the owner_id points to a user
++ each user has many cards, while a card belongs to a user
 
 # `Prices`
 
@@ -61,3 +64,5 @@
 | `price`          | float         | not null                      |
 | `updated_at`     | datetime      | not null                      |
 | `created_at`     | datetime      | not null                      |
++ the coin_id points to a coin
++ each coin has a history of many prices, and each price belongs to a coin
