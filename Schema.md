@@ -78,5 +78,6 @@
 | `amount`         | float         | not null                      |
 | `updated_at`     | datetime      | not null                      |
 | `created_at`     | datetime      | not null                      |
-+ the user_id and coin_id point to users and coins, respectively
-+ each user has many transactions and each transaction belongs to both a coin and a user
++ the user_id and coin_id point to users and coins respectively
++ each user and each coin have many transactions and each transaction belongs to both a coin and a user
++ like balances, this is essentially a joins table between users and coins, but this also includes dates, to keep track of a history of transactions
