@@ -14,7 +14,7 @@
 | `card_digest`    | string        | indexed                      |
 | `updated_at`     | datetime      | not null                     |
 | `created_at`     | datetime      | not null                     |
-
++ a user has many balances
 
 # `Coins`
 
@@ -66,3 +66,17 @@
 | `created_at`     | datetime      | not null                      |
 + the coin_id points to a coin
 + each coin has a history of many prices, and each price belongs to a coin
+
+# `Transactions`
+
+| Column Name      | Data Type     | Details                       |
+| ---------------- |:-------------:| -----------------------------:|
+| `id`             | integer       | not null, primary key, unique |
+| `date`           | datetime      | not null                      |
+| `user_id`        | integer       | not null, indexed, foreign_key|
+| `coin_id`        | integer       | not null, indexed, foreign_key|
+| `amount`         | float         | not null                      |
+| `updated_at`     | datetime      | not null                      |
+| `created_at`     | datetime      | not null                      |
++ the user_id and coin_id point to users and coins, respectively
++ each user has many transactions and each transaction belongs to both a coin and a user
