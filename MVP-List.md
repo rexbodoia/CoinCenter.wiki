@@ -1,7 +1,7 @@
 CoinCenter is a CoinBase clone, which allows users to view price history charts as well as buy and sell four of the most prominent cryptocurrencies
 
-### MVP list:
-1. New account creation, login, and demo login
+## MVP list:
+### 1. New account creation, login, and demo login
 2. Production README
 3. Hosting on Heroku
 + Dashboard tab (homepage):
