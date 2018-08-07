@@ -31,7 +31,7 @@
 + `/signin`
 + `/signup`
 + `/dashboard` - home page
-+ `/assets/coinSymbol` - prices and information for each coin
-+ `/buy/coinSymbol` - the buy page for buying a particular coin
-+ `/sell/coinSymbol` - the sell page for a particular coin
++ `/assets/:coinSymbol` - prices and information for each coin
++ `/buy/:coinSymbol` - the buy page for buying a particular coin
++ `/sell/:coinSymbol` - the sell page for a particular coin
 + `/` - navbar/header will render on all logged in pages
