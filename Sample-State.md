@@ -4,11 +4,11 @@
     users: {
       1: {
         id: 1,
-        username: "rexbodoia",
+        email: "rexbod@gmail.com",
       },
       2: {
         id: 2,
-        username: "johnsmith13",
+        email: "jsmith13@gmail.com",
       }
     },
     coins: {
@@ -100,7 +100,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect email/password combination"],
     addCard: ["Invalid card credentials"],
   },
   session: { currentUserId: 3 }
