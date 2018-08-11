@@ -4,4 +4,4 @@
 + [Routes](https://github.com/rexbodoia/CoinCenter/wiki/Routes)
 + [Schema](https://github.com/rexbodoia/CoinCenter/wiki/Schema)
 + [Sample-State](https://github.com/rexbodoia/CoinCenter/wiki/Sample-State)
-+ [CoinCenter Live!](https://coincenter.herokuapp.com/#/signin)
++ [CoinCenter Live!](https://coincenter.herokuapp.com/#/)
